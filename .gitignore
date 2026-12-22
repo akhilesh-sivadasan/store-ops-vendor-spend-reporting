@@ -1,0 +1,8 @@
+data/raw/*
+!data/raw/.gitkeep
+data/clean/
+output/contracts_standardized.csv
+notes/interview_notes.md
+__pycache__/
+.DS_Store
+~$*.xlsx

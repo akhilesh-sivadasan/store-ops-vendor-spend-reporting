@@ -1,0 +1,12 @@
+date,place,issue,detail
+2012-12-24,Ecuador,More than one row for the same date and place,Bridge: Puente Navidad | Additional: Navidad-1
+2012-12-31,Ecuador,More than one row for the same date and place,Bridge: Puente Primer dia del ano | Additional: Primer dia del ano-1
+2014-12-26,Ecuador,More than one row for the same date and place,Bridge: Puente Navidad | Additional: Navidad+1
+2016-05-01,Ecuador,More than one row for the same date and place,Holiday: Dia del Trabajo | Event: Terremoto Manabi+15
+2016-05-07,Ecuador,More than one row for the same date and place,Additional: Dia de la Madre-1 | Event: Terremoto Manabi+21
+2016-05-08,Ecuador,More than one row for the same date and place,Event: Terremoto Manabi+22 | Event: Dia de la Madre
+2016-07-24,Guayaquil,More than one row for the same date and place,Additional: Fundacion de Guayaquil-1 | Transfer: Traslado Fundacion de Guayaquil
+2017-04-13,Cuenca,Transfer row named like the original holiday,Fundacion de Cuenca; linked to 2017-04-12 Fundacion de Cuenca
+2017-09-29,Ibarra,Transfer row named like the original holiday,Fundacion de Ibarra; linked to 2017-09-28 Fundacion de Ibarra
+,Guayaquil,Same holiday typed differently in different years,"Fundacion de Guayaquil: 2013 Holiday, 2014 Holiday, 2015 Holiday, 2016 Holiday, 2017 Additional"
+,Guayaquil,Same holiday typed differently in different years,"Fundacion de Guayaquil-1: 2013 Additional, 2014 Additional, 2015 Holiday, 2016 Additional, 2017 Additional"

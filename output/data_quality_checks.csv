@@ -1,0 +1,31 @@
+dataset,check,count,example,action
+transactions,Duplicate store-date rows,0,-,None found
+transactions,Store numbers not in stores.csv,0,-,None found
+transactions,Dates missing for the whole chain,6,"2013-12-25, 2014-12-25, 2015-12-25, 2016-01-01, 2016-01-03, 2016-12-25",Treated as closed days; excluded from daily averages
+transactions,Stores whose first record is after 2013-01-02,8,store 20: 2015-02-13; store 21: 2015-07-24; store 22: 2015-10-09; store 29: 2015-03-20; store 36: 2013-05-09; store 42: 2015-08-21; store 52: 2017-04-20; store 53: 2014-05-29,Weeks before a store's first record are not counted as gaps
+transactions,Store-days missing inside a store's active range,613,store 18: 115 days; store 24: 104 days; store 25: 67 days,Flagged; weekly figures use average per reporting day
+transactions,Days below 10% of the store's median,6,store 2 2016-01-02: 6; store 1 2016-01-04: 10; store 53 2016-04-17: 33; store 53 2016-04-18: 54,Flagged and investigated; kept in totals
+transactions,Days above 3x the store's median,39,store 25 2013-02-09: 3091; store 25 2013-02-10: 3331; store 25 2013-02-11: 2763; store 26 2013-12-24: 2108,"Kept; 29 of the 39 are store 25 (Salinas), mostly Carnaval and Christmas"
+transactions,Zero or negative transaction counts,0,-,None found
+holidays_events,Holidays marked transferred=True,12,2012-10-09 Independencia de Guayaquil; 2013-10-09 Independencia de Guayaquil; 2014-10-09 Independencia de Guayaquil,Not counted as a day off on the listed date
+holidays_events,Rows of type Transfer (the moved day off),12,2012-10-12 Traslado Independencia de Guayaquil; 2013-10-11 Traslado Independencia de Guayaquil; 2014-10-10 Traslado Independencia de Guayaquil,Counted as the observed holiday
+holidays_events,Transfer rows whose description lacks 'Traslado',2,2017-04-13 Fundacion de Cuenca; 2017-09-29 Fundacion de Ibarra,Linked to the original by locale_name and year instead of description
+holidays_events,Dates with more than one row for the same place,7,2012-12-24 Ecuador; 2012-12-31 Ecuador; 2014-12-26 Ecuador; 2016-05-01 Ecuador,Both kept; the calendar shows every row for that date
+holidays_events,Same holiday name typed differently across years,2,Guayaquil: Fundacion de Guayaquil; Guayaquil: Fundacion de Guayaquil-1,Logged for review; type taken as given
+holidays_events,Holiday places with no store,0,-,"Kept in the calendar, no transaction comparison"
+contracts,Repeated or empty value columns in the export,3,"Total Contract Value.1, Original Contract Value.1, Amendment Value",Dropped; the first set of value columns is used
+contracts,Organizations in the export,1,Department of Finance Canada,Scope is this one department
+contracts,Duplicate Reference Numbers,0,-,None found
+contracts,Missing Vendor Name,0,-,Flagged MISSING_KEY_FIELD
+contracts,Missing Procurement Identification Number,0,-,Flagged MISSING_KEY_FIELD
+contracts,Missing Contract Date,0,-,Flagged MISSING_KEY_FIELD
+contracts,Missing Economic Object Code,1,C-HIST-2005-2006-Q2-00019,Flagged MISSING_KEY_FIELD
+contracts,Missing Description of Work English,0,-,Flagged MISSING_KEY_FIELD
+contracts,Total Contract Value zero or negative,7,"C-2018-2019-Q4-00044, C-2020-2021-Q4-00045, C-2022-2023-Q3-00029",Flagged ZERO_OR_NEGATIVE_VALUE
+contracts,Negative amendment values,33,"C-2016-2017-Q1-00061, C-2016-2017-Q1-00066, C-2016-2017-Q2-00020",Kept as decreases; flagged ZERO_OR_NEGATIVE_VALUE when in scope
+contracts,Historical (C-HIST) rows with Original Contract Value of 0,1763,Older format only fills the total,Total used as the value for these rows
+contracts,Unparseable dates,0,-,Flagged DATE_ISSUE
+contracts,End date before start date,67,"C-2018-2019-Q1-00022, C-HIST-2004-2005-Q1-00030, C-HIST-2004-2005-Q1-00031",Flagged DATE_ISSUE
+contracts,Vendors written more than one way (case/punctuation only),206,1851665 Ont LTD (Donna Kinoshita) | 1851665 Ont LTD  (Donna Kinoshita); 1E LIMITED | 1E Limited,Standardized in 05_vendor_spend.py
+contracts,Procurement IDs with more than one vendor name,106,"2BDC30112, 2BS074069, 2BS952534F","Flagged NAME_MATCH_REVIEW, not merged"
+contracts,Amendment rows,443,-,Linked to the original by Procurement ID

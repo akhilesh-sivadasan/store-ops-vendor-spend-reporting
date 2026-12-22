@@ -1,0 +1,57 @@
+reference_number,procurement_id,vendor,contract_date,fy_quarter,row_value,reason_code,detail
+C-2025-2026-Q2-00007,570622025F,Microsoft Canada Inc.,2025-07-25,2025-26 Q2,22997.76,POSSIBLE_DUPLICATE,Same vendor and value within 7 days under another procurement ID
+C-2025-2026-Q2-00009,570592025F,Microsoft Canada Inc.,2025-07-30,2025-26 Q2,22997.76,POSSIBLE_DUPLICATE,Same vendor and value within 7 days under another procurement ID
+C-2024-2025-Q4-00020,320991100F,Microsoft Canada Inc.,2025-02-14,2024-25 Q4,55194.62,LARGE_AMENDMENT,"Amendment of $55,195 against an original of $17,301"
+C-2024-2025-Q4-00036,4003503,Telfer Executive Programs,2025-03-07,2024-25 Q4,198880.0,LARGE_AMENDMENT,"Amendment of $198,880 against an original of $186,450"
+C-2024-2025-Q3-00031,6074211696,Risk Management Solutions Inc.,2024-12-16,2024-25 Q3,313610.53,LARGE_AMENDMENT,"Amendment of $313,611 against an original of $301,130"
+C-2024-2025-Q3-00020,6074221474,S&P Global Canada Corp.,2024-12-05,2024-25 Q3,84322.63,LARGE_AMENDMENT,"Amendment of $84,323 against an original of $46,247"
+C-2025-2026-Q3-00022,6074221474,S&P Gobal Canada Corp.,2025-11-12,2025-26 Q3,53029.09,LARGE_AMENDMENT,"Amendment of $53,029 against an original of $46,247"
+C-2024-2025-Q3-00005,6074230310,Asokan Business Interiors Inc.,2024-10-21,2024-25 Q3,73088.4,LARGE_AMENDMENT,"Amendment of $73,088 against an original of $72,948"
+C-2024-2025-Q4-00039,6074231572,Haver Analytics,2025-03-18,2024-25 Q4,118174.69,LARGE_AMENDMENT,"Amendment of $118,175 against an original of $106,408"
+C-2025-2026-Q4-00006,6074231572,Haver Analytics,2026-01-19,2025-26 Q4,128991.0,LARGE_AMENDMENT,"Amendment of $128,991 against an original of $106,408"
+C-2025-2026-Q1-00013,6074240461,Canadian Resort Hotels Limited,2025-05-16,2025-26 Q1,215287.53,LARGE_AMENDMENT,"Amendment of $215,288 against an original of $161,700"
+C-2025-2026-Q1-00023,6074240461,Canadian Resort Hotels Limited,2025-06-19,2025-26 Q1,232472.22,LARGE_AMENDMENT,"Amendment of $232,472 against an original of $161,700"
+C-2024-2025-Q1-00002,700433063F,Microsoft Canada Inc.,2024-04-09,2024-25 Q1,539796.44,LARGE_AMENDMENT,"Amendment of $539,796 against an original of $190,485"
+C-2024-2025-Q4-00025,700433063F,Microsoft Canada Inc.,2025-02-18,2024-25 Q4,235870.56,LARGE_AMENDMENT,"Amendment of $235,871 against an original of $190,485"
+C-2025-2026-Q1-00024,8063586,Université Sainte-Anne,2025-06-27,2025-26 Q1,60554.0,LARGE_AMENDMENT,"Amendment of $60,554 against an original of $23,696"
+C-2025-2026-Q4-00036,8063586,Université Sainte-Anne,2026-03-27,2025-26 Q4,37000.0,LARGE_AMENDMENT,"Amendment of $37,000 against an original of $23,696"
+C-2024-2025-Q4-00049,6048603,Diane Walsh,2025-03-25,2024-25 Q4,-27652.86,ZERO_OR_NEGATIVE_VALUE,"Total $11,501.64, value added $-27,652.86"
+C-2024-2025-Q1-00004,6046944,Laurier Computers Limited,2024-04-15,2024-25 Q1,13119.3,DATE_ISSUE,"Start 2024-02-26, end 2024-03-18, contract date 2024-04-15"
+C-2024-2025-Q4-00029,4004273,A. Net Solutions Inc.,2025-02-26,2024-25 Q4,11331.08,NAME_MATCH_REVIEW,Vendor appears in vendor_match_review.csv
+C-2025-2026-Q3-00036,4004579,BP&M Government IM & IT Consulting,2025-12-19,2025-26 Q3,35595.0,NAME_MATCH_REVIEW,Vendor appears in vendor_match_review.csv
+C-2025-2026-Q4-00038,4004579,BP&M Consulting Inc.,2026-03-30,2025-26 Q4,0.0,NAME_MATCH_REVIEW,Vendor appears in vendor_match_review.csv
+C-2025-2026-Q4-00005,4004614,A. Net Solutions Inc.,2026-01-19,2025-26 Q4,11331.08,NAME_MATCH_REVIEW,Vendor appears in vendor_match_review.csv
+C-2024-2025-Q1-00006,6040374,Nations Translation Group LP,2024-04-29,2024-25 Q1,12069.69,NAME_MATCH_REVIEW,Vendor appears in vendor_match_review.csv
+C-2024-2025-Q1-00004,6046944,Laurier Computers Limited,2024-04-15,2024-25 Q1,13119.3,NAME_MATCH_REVIEW,Vendor appears in vendor_match_review.csv
+C-2024-2025-Q2-00018,6048514,Nations Translation Group LP,2024-09-12,2024-25 Q2,39999.99,NAME_MATCH_REVIEW,Vendor appears in vendor_match_review.csv
+C-2025-2026-Q2-00005,6048514,Nations Translation Group LP,2025-07-16,2025-26 Q2,0.0,NAME_MATCH_REVIEW,Vendor appears in vendor_match_review.csv
+C-2025-2026-Q3-00027,6048514,Nations Translation Group LP,2025-11-28,2025-26 Q3,0.0,NAME_MATCH_REVIEW,Vendor appears in vendor_match_review.csv
+C-2025-2026-Q4-00013,6048514,Nations Translation Group LP,2026-02-04,2025-26 Q4,0.0,NAME_MATCH_REVIEW,Vendor appears in vendor_match_review.csv
+C-2024-2025-Q4-00014,6050382,ECOLE DE LANGUES ABCE INC.,2025-02-07,2024-25 Q4,13500.0,NAME_MATCH_REVIEW,Vendor appears in vendor_match_review.csv
+C-2024-2025-Q3-00020,6074221474,S&P Global Canada Corp.,2024-12-05,2024-25 Q3,84322.63,NAME_MATCH_REVIEW,Vendor appears in vendor_match_review.csv
+C-2025-2026-Q3-00022,6074221474,S&P Gobal Canada Corp.,2025-11-12,2025-26 Q3,53029.09,NAME_MATCH_REVIEW,Vendor appears in vendor_match_review.csv
+C-2024-2025-Q3-00028,6074230800,Capital Economics,2024-12-12,2024-25 Q3,2060.17,NAME_MATCH_REVIEW,Vendor appears in vendor_match_review.csv
+C-2024-2025-Q4-00048,6074241441,Capital Economics Toronto Branch,2025-03-21,2024-25 Q4,80012.34,NAME_MATCH_REVIEW,Vendor appears in vendor_match_review.csv
+C-2024-2025-Q1-00014,8060424,Thomson Reuters Canada Ltd,2024-05-29,2024-25 Q1,79784.06,NAME_MATCH_REVIEW,Vendor appears in vendor_match_review.csv
+C-2024-2025-Q1-00012,8060453,S&P Global Canada Corp.,2024-05-27,2024-25 Q1,119848.17,NAME_MATCH_REVIEW,Vendor appears in vendor_match_review.csv
+C-2024-2025-Q2-00019,8061150,Rogers Communications,2024-09-18,2024-25 Q2,33486.43,NAME_MATCH_REVIEW,Vendor appears in vendor_match_review.csv
+C-2024-2025-Q2-00016,8061174,Language Research and Development Group Inc. (LRDG Inc.),2024-08-29,2024-25 Q2,399997.44,NAME_MATCH_REVIEW,Vendor appears in vendor_match_review.csv
+C-2024-2025-Q3-00014,8061917,Centre for the Study of Living,2024-11-26,2024-25 Q3,13221.0,NAME_MATCH_REVIEW,Vendor appears in vendor_match_review.csv
+C-2024-2025-Q4-00016,8062581,Encore Global Events (3627730 Canada Inc.),2025-02-11,2024-25 Q4,57122.53,NAME_MATCH_REVIEW,Vendor appears in vendor_match_review.csv
+C-2024-2025-Q4-00052,8062581,Encore Global Events (3627730 Canada Inc.),2025-03-26,2024-25 Q4,5948.14,NAME_MATCH_REVIEW,Vendor appears in vendor_match_review.csv
+C-2024-2025-Q4-00028,8062782,PDVision Canada Inc.,2025-02-25,2024-25 Q4,30329.2,NAME_MATCH_REVIEW,Vendor appears in vendor_match_review.csv
+C-2024-2025-Q4-00034,8062923,Canadian Internet Registration Authority,2025-03-05,2024-25 Q4,22111.33,NAME_MATCH_REVIEW,Vendor appears in vendor_match_review.csv
+C-2025-2026-Q3-00016,8062923,Canadian Internet Registration,2025-11-04,2025-26 Q3,661.05,NAME_MATCH_REVIEW,Vendor appears in vendor_match_review.csv
+C-2024-2025-Q4-00043,8063250,Language Research Development Group,2025-03-20,2024-25 Q4,39994.0,NAME_MATCH_REVIEW,Vendor appears in vendor_match_review.csv
+C-2024-2025-Q4-00045,8063299,S&P Global Canada Corp.,2025-03-20,2024-25 Q4,129916.21,NAME_MATCH_REVIEW,Vendor appears in vendor_match_review.csv
+C-2024-2025-Q4-00056,8063376,Language Research Development Group,2025-03-31,2024-25 Q4,305390.8,NAME_MATCH_REVIEW,Vendor appears in vendor_match_review.csv
+C-2025-2026-Q2-00016,8063376,Language Research Development Group,2025-09-10,2025-26 Q2,94609.2,NAME_MATCH_REVIEW,Vendor appears in vendor_match_review.csv
+C-2025-2026-Q1-00022,8063887,Thomson Reuters Canada Ltd,2025-06-11,2025-26 Q1,18217.86,NAME_MATCH_REVIEW,Vendor appears in vendor_match_review.csv
+C-2025-2026-Q1-00019,8064024,Thomson Reuters Canada Ltd,2025-06-02,2025-26 Q1,81379.74,NAME_MATCH_REVIEW,Vendor appears in vendor_match_review.csv
+C-2025-2026-Q2-00014,8064478,Rogers Communications,2025-08-22,2025-26 Q2,34489.87,NAME_MATCH_REVIEW,Vendor appears in vendor_match_review.csv
+C-2025-2026-Q3-00033,8065751,Centre for the Study of Living,2025-12-12,2025-26 Q3,23730.0,NAME_MATCH_REVIEW,Vendor appears in vendor_match_review.csv
+C-2025-2026-Q4-00002,8065986,Capital Economics Toronto Branch,2026-01-14,2025-26 Q4,80481.22,NAME_MATCH_REVIEW,Vendor appears in vendor_match_review.csv
+C-2025-2026-Q4-00016,8066413,Canadian Internet Registration Authority,2026-02-13,2025-26 Q4,22705.38,NAME_MATCH_REVIEW,Vendor appears in vendor_match_review.csv
+C-2025-2026-Q4-00023,8066614,PDSVISION Canada Inc.,2026-03-04,2025-26 Q4,33312.4,NAME_MATCH_REVIEW,Vendor appears in vendor_match_review.csv
+C-2025-2026-Q4-00033,8066896,S&P Global Canada Corp.,2026-03-19,2025-26 Q4,131671.83,NAME_MATCH_REVIEW,Vendor appears in vendor_match_review.csv
+C-2025-2026-Q4-00037,8066974,Language Research Development Group,2026-03-27,2025-26 Q4,169800.75,NAME_MATCH_REVIEW,Vendor appears in vendor_match_review.csv
